@@ -1,0 +1,6 @@
+{
+  "nome": "TechNova",
+  "sector": "Tecnologia",
+  "localizacao": "Sao Paulo",
+  "data_registro": "2022-03-01"
+}
